@@ -6,21 +6,17 @@ The soft edges. The generic composition. The colours that are technically fine b
 
 This repository documents the specific decisions — lighting direction, surface material, model-specific behaviour, composition ratios — that separate content that stops people from content that doesn't.
 
-It was built during production of **ICARE**, a fisetin supplement brand launching in France in October 2026. Every prompt here was tested against a real brief, with real production constraints, for a real regulatory environment.
-
 ---
 
 ## What this is
 
 A production system. Not templates to copy-paste — a methodology to understand, so you can generate results for any brief, any aesthetic, any subject.
 
-Three layers:
+Two layers:
 
 **`SYSTEM.md`** — Why luxury AI content fails, and the exact decisions that fix it. Read this first.
 
 **Prompt library** — `editorial/`, `reels/`, `supplements/` — tested prompts with production notes on what they actually achieve and where they fail.
-
-**`case-studies/icare/`** — A live brand production, fully documented. Brief → visual identity → content pipeline. All decisions visible.
 
 ---
 
@@ -41,7 +37,6 @@ All prompts in this library note which model they were tested on and where cross
 ```
 higgsfield-luxury-prompts/
 ├── SYSTEM.md               ← start here
-├── BENCHMARK.md            ← real model comparison with outputs
 ├── editorial/
 │   ├── hero-shots.md       ← still life · Wallpaper* · Kinfolk register
 │   ├── product-reveal.md   ← dark void · Maison Margiela codes
@@ -49,11 +44,9 @@ higgsfield-luxury-prompts/
 ├── reels/
 │   ├── dark-void-reveal.md ← 8–12s reveal sequence
 │   └── cinematic-ingredient.md   ← macro to wide · ingredient story
-├── supplements/
-│   ├── botanical-stills.md ← raw ingredient photography codes
-│   └── apothecary-codes.md ← dark glass · amber light · parchment
-└── case-studies/
-    └── icare/              ← live brand production case study
+└── supplements/
+    ├── botanical-stills.md ← raw ingredient photography codes
+    └── apothecary-codes.md ← dark glass · amber light · parchment
 ```
 
 ---
@@ -71,8 +64,7 @@ The difference is everything. All prompts in this library apply this rule.
 
 ## Status
 
-`active` — updated as Higgsfield models drop.  
-Next update: Seedance 2.5 motion parameter documentation (September 2026).
+`active` — updated as Higgsfield models drop.
 
 ---
 

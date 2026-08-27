@@ -112,8 +112,8 @@ The visual solution: **botanical honesty**. Show the ingredient in its raw form 
 
 Then: the product in a register that says it belongs on a shelf with Aesop, not with paracetamol.
 
-This combination — ingredient truth + editorial restraint — is what the ICARE production system is built on.
+This combination — ingredient truth + editorial restraint — is the brief for any premium supplement brand.
 
 ---
 
-*Developed during production of ICARE, 2026. Updated as models improve and production continues.*
+*Updated as models improve and production continues.*
