@@ -1,5 +1,12 @@
 # higgsfield-luxury-prompts
 
+<div align="center">
+<img src="generated/saffron.png" width="60%" alt="Saffron stigmas on aged travertine — Wallpaper* editorial register">
+<br/><sub><code>soul_2</code> &nbsp;·&nbsp; saffron stigmas on aged travertine &nbsp;·&nbsp; raking light 15°, Phase One 100MP &nbsp;·&nbsp; 1536×2048</sub>
+</div>
+
+<br/>
+
 **Most AI content looks like AI content.**
 
 The soft edges. The generic composition. The colours that are technically fine but feel like nothing. You've seen ten thousand of them. You scrolled past all of them.
