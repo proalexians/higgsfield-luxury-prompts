@@ -142,6 +142,6 @@ higgsfield-luxury-prompts/
 
 <div align="center">
 
-built by [@proalexians](https://github.com/proalexians)
+built by [@Alexian](https://github.com/Alexian)
 
 </div>
