@@ -56,15 +56,44 @@ The model reads left to right and weights earlier tokens more heavily. Subject a
 
 ---
 
-## Annotated example — editorial still life
+## Register: Wallpaper* editorial still life
+
+**The brief:** one ingredient, one surface, one light. The surface is half the image. The negative space is an argument, not an absence.
+
+**What makes this register work:**
+
+| Element | What to write | What it does |
+|---|---|---|
+| Subject | Name the exact thing — `three saffron stigmas` not `spice` | The model has seen saffron in editorial context. Generic terms generate generic results |
+| Quantity | State the number — `three` · `one cut open` | Forces geometry: the model composes with three objects, not a scatter |
+| Surface | `aged travertine` · `unpolished` | Travertine carries a register the model knows — Provençal, apothecary, slow. "Stone" carries nothing |
+| Light | `raking light from left at 15°` | Low-angle side light reveals grain and texture. Overhead light flattens the surface into a colour |
+| Composition | `negative space on right third` | Stated ratio prevents the model from centring the subject or filling the frame |
+| Publication | `Wallpaper* magazine editorial aesthetic` | Activates: controlled negative space, colour restraint, non-dramatic light, architectural framing. "Luxury" activates the opposite |
+| Focus | `tack sharp on closest stigma` | Names the focus point — prevents the model from averaging sharpness across all three |
+| Exclusions | `no text, no people, no reflections, no lens flare` | Four separate model defaults suppressed with one line |
+
+**Full tested prompt** — produced the image above:
 
 ```
-Three saffron stigmas scattered on aged travertine,          ← subject · surface selected for warmth and grain
-raking light from left at 15° angle,                        ← single source · direction specified · no fill
-extreme close-up, negative space on right third,            ← composition ratio stated explicitly
-Wallpaper* magazine editorial aesthetic,                    ← publication reference, not quality descriptor
-shot on Phase One 100MP, tack sharp on closest stigma,      ← technical anchor · focus point named
-no text, no people, no reflections, no lens flare           ← model defaults suppressed
+Three saffron stigmas scattered on aged travertine,
+raking light from left at 15° angle,
+extreme close-up, negative space on right third,
+Wallpaper* magazine editorial aesthetic,
+shot on Phase One 100MP, tack sharp on closest stigma,
+no text, no people, no reflections, no lens flare
+```
+
+**Seed:** not recorded · **Model:** soul_2 · **Ratio:** 3:4
+
+**Register variations by ingredient and surface:**
+
+```
+"Three vanilla pods on dark wenge"      → warmer register, lose the Provençal, gain dark-spice territory
+"Raw cacao pod, cut open, dark slate"   → contre-jour to show interior, cooler 5500K, less apothecary
+"Dried lavender stems on raw linen"     → surface becomes fabric, raking light reveals weave as much as stem
+"Black truffle shaved on white marble"  → surface contrast reversal, cold 5200K, truffle texture is the subject
+"Cardamom pods, overhead 90°"          → shift to overhead, lose the raking — geometry replaces texture
 ```
 
 **What "aged travertine" does that "stone surface" doesn't:**
